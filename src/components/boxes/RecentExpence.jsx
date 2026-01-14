@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React from "react";
 
 const RecentExpence = ({ expences }) => {
@@ -8,6 +9,8 @@ const RecentExpence = ({ expences }) => {
       <h1 className="text-xl font-medium border-b-2 pb-3 border-gray-200">
         Recent Expences
       </h1>
+
+   
 
       <div className="flex h-40">
         <div>
@@ -37,10 +40,10 @@ const RecentExpence = ({ expences }) => {
 
         {expences.length >= 5 ? (
           <div className=" w-full h- flex items-center justify-center text-blue-500">
-            <a className="border-b-2 border-gray-300" href="/expences ">
-              {" "}
-              View All Expences{" "}
-            </a>
+            <Link className="border-b-2 border-gray-300" to="/expences ">
+            
+              View All Expences
+            </Link>
           </div>
         ) : (
           ""

@@ -22,7 +22,8 @@ const Addexpence = ({expences , setexpences}) => {
       } 
 
     const newExpence = {
-      
+         
+      id: Date.now(),
         date,
         title,
         catagory,

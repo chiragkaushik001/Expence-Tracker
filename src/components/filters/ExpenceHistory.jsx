@@ -1,19 +1,21 @@
 import React, { useState } from 'react'
 
 const ExpenceHistory = ({expences , setexpences , data}) => {
- 
+
+  
+  
   const deleteExpence = (id) => {
       setexpences( expences.filter( exp => exp.id !== id ))
        } 
 
-    
-       return (
+
+        return (
     
 
           <div className="px-0.5 h-full w-full">
        <div id="history" className="h-full w-full bg-white flex flex-col ">
         
-        {data.length === 0 ? " No Expences Yet" :data.map((exp ,idx )=> {
+        {data.length === 0 ? " No Expences Yet" :[...data].reverse().map((exp ,idx )=> {
                
                return <div key={idx} className="h-10 w-full flex  items-center px-5 border-b-2  border-zinc-400 justify-between "> 
 
